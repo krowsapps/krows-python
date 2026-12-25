@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "krows"
+version = "1.0.0"
+description = "Official Krows library: customers, invoices, payments, stock, expenses and team."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Krows", email = "hello@krows.app" }]
+keywords = ["krows", "invoicing", "invoices", "verifactu", "payments", "expenses", "stock", "accounting", "api"]
+classifiers = ["Programming Language :: Python :: 3", "Typing :: Typed", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://developers.krows.app"
+Source = "https://github.com/krowsapps/krows-python"
+Changelog = "https://github.com/krowsapps/krows-python/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["krows"]
+
+[tool.setuptools.package-data]
+krows = ["py.typed", "*.pyi"]
