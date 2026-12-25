@@ -98,6 +98,13 @@ class Tests(unittest.TestCase):
         self.assertIn(b'{"a": 1}', seen[0][3])
         self.assertEqual(k.invoices.pdf("inv_1"), b"%PDF")
 
+    def test_one_key_for_many_accounts(self):
+        k = api()
+        k.accounts.create(name="Bar Pepe", tax_id="B87654323")
+        k.with_account("acct_1").request("GET", "/invoices")
+        k.request("GET", "/customers")
+        self.assertEqual([next((v for h, v in x[2].items() if h.lower() == "krows-account"), None) for x in seen], [None, "acct_1", None])
+
     def test_keys(self):
         self.assertRaises(KrowsError, Krows, "pk_test_abc")
         self.assertNotIn("sk_test_abcdefghijkl", repr(Krows("sk_test_abcdefghijkl")))

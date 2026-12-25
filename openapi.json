@@ -67,6 +67,10 @@
    "description": "The company of the key you are using. Handy for checking a key works and what it can do."
   },
   {
+   "name": "Accounts",
+   "description": "The companies of your customers. Only with a developer key. To do something in one of them, send its ID in the header `Krows-Account`. The whole guide."
+  },
+  {
    "name": "Webhook endpoints",
    "description": "Where Krows sends your events. Those created with a test key only get test events. Up to 5 in each mode."
   },
@@ -96,6 +100,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -333,6 +340,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -412,6 +422,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -471,6 +484,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -653,6 +669,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -944,6 +963,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1028,6 +1050,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1090,6 +1115,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -1308,6 +1336,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1409,6 +1440,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -1603,6 +1637,9 @@
         "expired"
        ]
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1675,6 +1712,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1742,6 +1782,9 @@
       "schema": {
        "type": "boolean"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1810,6 +1853,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -1850,6 +1896,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -2195,6 +2244,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -2306,6 +2358,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -2395,6 +2450,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -2622,6 +2680,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -2676,6 +2737,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -2787,6 +2851,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -2910,6 +2977,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -3036,6 +3106,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -3216,6 +3289,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -3247,6 +3323,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -3466,6 +3545,9 @@
        "type": "string",
        "format": "date"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -3540,6 +3622,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -3586,6 +3671,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -3830,6 +3918,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -3914,6 +4005,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -3976,6 +4070,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -4152,6 +4249,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -4257,6 +4357,9 @@
        "type": "string",
        "pattern": "^plink_[0-9a-f]{32}$"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -4342,6 +4445,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -4427,6 +4533,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -4480,6 +4589,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -4713,6 +4825,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -4790,6 +4905,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -4845,6 +4963,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -5030,6 +5151,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -5442,6 +5566,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -5543,6 +5670,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -5622,6 +5752,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -5875,6 +6008,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -5929,6 +6065,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6009,6 +6148,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -6110,6 +6252,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -6233,6 +6378,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6260,7 +6408,11 @@
     "tags": [
      "Account"
     ],
-    "parameters": [],
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
+     }
+    ],
     "responses": {
      "200": {
       "description": "OK",
@@ -6298,6 +6450,636 @@
     }
    }
   },
+  "/accounts": {
+   "post": {
+    "operationId": "accounts_create",
+    "summary": "Create an account",
+    "tags": [
+     "Accounts"
+    ],
+    "description": "It works in test mode right away. The same `tax_id` cannot be in two of your accounts.",
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/IdempotencyKey"
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "name": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "What you call it. It is not on the invoices."
+         },
+         "legal_name": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Its name on the invoices. For a self-employed person, their full name. Defaults to `name`."
+         },
+         "type": {
+          "type": "string",
+          "enum": [
+           "company",
+           "individual"
+          ],
+          "description": "`company` or `individual`. If you don't send it, it comes from the tax ID."
+         },
+         "tax_id": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "Spanish tax ID: NIF, NIE or CIF. It is checked."
+         },
+         "address": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 300,
+          "description": "Its address on the invoices. Needed before the authorization."
+         },
+         "city": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 80,
+          "description": "City where it signs the authorization."
+         },
+         "email": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "format": "email",
+          "description": "Whoever represents it."
+         },
+         "external_id": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 120,
+          "description": "Your own ID for this customer. It cannot repeat among your accounts."
+         },
+         "metadata": {
+          "type": [
+           "object",
+           "null"
+          ],
+          "additionalProperties": {
+           "type": [
+            "string",
+            "number",
+            "boolean"
+           ]
+          },
+          "maxProperties": 20,
+          "description": "Up to 20 keys of your own, with text, numbers or booleans. Sending it replaces the previous one."
+         }
+        },
+        "required": [
+         "name",
+         "tax_id"
+        ]
+       },
+       "example": {
+        "name": "Bar Pepe",
+        "legal_name": "Bar Pepe SL",
+        "tax_id": "B87654323",
+        "address": "Calle Luna 8, 28004 Madrid",
+        "email": "pepe@barpepe.example",
+        "external_id": "customer-1042"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/connected_account"
+        },
+        "example": {
+         "id": "acct_8c699d5ddade42978993091014f72360",
+         "object": "connected_account",
+         "type": "company",
+         "name": "Bar Pepe",
+         "legal_name": "Bar Pepe SL",
+         "tax_id": "B87654323",
+         "address": "Calle Luna 8, 28004 Madrid",
+         "city": null,
+         "country": "ES",
+         "email": "pepe@barpepe.example",
+         "can_issue_live": false,
+         "authorization": {
+          "status": "not_started",
+          "pending": [
+           "company_document",
+           "identity",
+           "signature"
+          ],
+          "requested": null,
+          "authorized": null
+         },
+         "external_id": "customer-1042",
+         "metadata": {},
+         "archived": false,
+         "created": "2026-12-22T09:30:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   },
+   "get": {
+    "operationId": "accounts_list",
+    "summary": "List accounts",
+    "tags": [
+     "Accounts"
+    ],
+    "parameters": [
+     {
+      "name": "external_id",
+      "in": "query",
+      "description": "Only the one with this ID of yours.",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "archived",
+      "in": "query",
+      "description": "Send `true` to include the archived ones.",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "description": "How many objects to return, from 1 to 100. Defaults to 20.",
+      "schema": {
+       "type": "integer"
+      }
+     },
+     {
+      "name": "starting_after",
+      "in": "query",
+      "description": "ID of the last object of the previous page.",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "object": {
+           "const": "list"
+          },
+          "url": {
+           "type": "string"
+          },
+          "data": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/connected_account"
+           }
+          },
+          "has_more": {
+           "type": "boolean"
+          }
+         }
+        },
+        "example": {
+         "object": "list",
+         "url": "/v1/accounts",
+         "data": [
+          {
+           "id": "acct_8c699d5ddade42978993091014f72360",
+           "object": "connected_account",
+           "type": "company",
+           "name": "Bar Pepe",
+           "legal_name": "Bar Pepe SL",
+           "tax_id": "B87654323",
+           "address": "Calle Luna 10, 28004 Madrid",
+           "city": null,
+           "country": "ES",
+           "email": "pepe@barpepe.example",
+           "can_issue_live": false,
+           "authorization": {
+            "status": "pending",
+            "pending": [
+             "company_document",
+             "identity",
+             "signature"
+            ],
+            "requested": "2026-12-22T09:30:00.000Z",
+            "authorized": null
+           },
+           "external_id": "customer-1042",
+           "metadata": {},
+           "archived": false,
+           "created": "2026-12-22T09:30:00.000Z"
+          }
+         ],
+         "has_more": false
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   }
+  },
+  "/accounts/{id}": {
+   "get": {
+    "operationId": "accounts_get",
+    "summary": "Get an account",
+    "tags": [
+     "Accounts"
+    ],
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/connected_account"
+        },
+        "example": {
+         "id": "acct_8c699d5ddade42978993091014f72360",
+         "object": "connected_account",
+         "type": "company",
+         "name": "Bar Pepe",
+         "legal_name": "Bar Pepe SL",
+         "tax_id": "B87654323",
+         "address": "Calle Luna 8, 28004 Madrid",
+         "city": null,
+         "country": "ES",
+         "email": "pepe@barpepe.example",
+         "can_issue_live": false,
+         "authorization": {
+          "status": "pending",
+          "pending": [
+           "company_document",
+           "identity",
+           "signature"
+          ],
+          "requested": "2026-12-22T09:30:00.000Z",
+          "authorized": null
+         },
+         "external_id": "customer-1042",
+         "metadata": {},
+         "archived": false,
+         "created": "2026-12-22T09:30:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   },
+   "patch": {
+    "operationId": "accounts_update",
+    "summary": "Change an account",
+    "tags": [
+     "Accounts"
+    ],
+    "description": "Once it is authorized, `tax_id` and `legal_name` come from its documents and no longer change.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "$ref": "#/components/parameters/IdempotencyKey"
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "name": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "What you call it. It is not on the invoices."
+         },
+         "legal_name": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Its name on the invoices. For a self-employed person, their full name. Defaults to `name`."
+         },
+         "tax_id": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "Spanish tax ID: NIF, NIE or CIF. It is checked."
+         },
+         "address": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 300,
+          "description": "Its address on the invoices. Needed before the authorization."
+         },
+         "city": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 80,
+          "description": "City where it signs the authorization."
+         },
+         "email": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "format": "email",
+          "description": "Whoever represents it."
+         },
+         "external_id": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "maxLength": 120,
+          "description": "Your own ID for this customer. It cannot repeat among your accounts."
+         },
+         "metadata": {
+          "type": [
+           "object",
+           "null"
+          ],
+          "additionalProperties": {
+           "type": [
+            "string",
+            "number",
+            "boolean"
+           ]
+          },
+          "maxProperties": 20,
+          "description": "Up to 20 keys of your own, with text, numbers or booleans. Sending it replaces the previous one."
+         }
+        }
+       },
+       "example": {
+        "address": "Calle Luna 10, 28004 Madrid"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/connected_account"
+        },
+        "example": {
+         "id": "acct_8c699d5ddade42978993091014f72360",
+         "object": "connected_account",
+         "type": "company",
+         "name": "Bar Pepe",
+         "legal_name": "Bar Pepe SL",
+         "tax_id": "B87654323",
+         "address": "Calle Luna 10, 28004 Madrid",
+         "city": null,
+         "country": "ES",
+         "email": "pepe@barpepe.example",
+         "can_issue_live": false,
+         "authorization": {
+          "status": "pending",
+          "pending": [
+           "company_document",
+           "identity",
+           "signature"
+          ],
+          "requested": "2026-12-22T09:30:00.000Z",
+          "authorized": null
+         },
+         "external_id": "customer-1042",
+         "metadata": {},
+         "archived": false,
+         "created": "2026-12-22T09:30:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   },
+   "delete": {
+    "operationId": "accounts_delete",
+    "summary": "Archive an account",
+    "tags": [
+     "Accounts"
+    ],
+    "description": "It stops issuing at once and cannot be brought back. Its data can still be read.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "$ref": "#/components/parameters/IdempotencyKey"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/connected_account"
+        },
+        "example": {
+         "id": "acct_8c699d5ddade42978993091014f72360",
+         "object": "connected_account",
+         "type": "company",
+         "name": "Bar Pepe",
+         "legal_name": "Bar Pepe SL",
+         "tax_id": "B87654323",
+         "address": "Calle Luna 10, 28004 Madrid",
+         "city": null,
+         "country": "ES",
+         "email": "pepe@barpepe.example",
+         "can_issue_live": false,
+         "authorization": {
+          "status": "pending",
+          "pending": [
+           "company_document",
+           "identity",
+           "signature"
+          ],
+          "requested": "2026-12-22T09:30:00.000Z",
+          "authorized": null
+         },
+         "external_id": "customer-1042",
+         "metadata": {},
+         "archived": true,
+         "created": "2026-12-22T09:30:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   }
+  },
+  "/accounts/{id}/authorization_link": {
+   "post": {
+    "operationId": "accounts_authorization_link",
+    "summary": "Ask for authorization",
+    "tags": [
+     "Accounts"
+    ],
+    "description": "Returns a link that works for 30 days. Whoever represents the company opens it, identifies themselves and signs. Needs a card in your console.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "$ref": "#/components/parameters/IdempotencyKey"
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "email": {
+          "type": "string",
+          "format": "email",
+          "description": "If you send it, we email the link on your behalf."
+         },
+         "return_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where they go when they finish."
+         },
+         "language": {
+          "type": "string",
+          "enum": [
+           "es",
+           "en"
+          ],
+          "description": "Language of the page and the email: `es`, the default, or `en`."
+         }
+        }
+       },
+       "example": {
+        "return_url": "https://yourapp.com/ready"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "object": {
+           "type": "string"
+          },
+          "account": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "url": {
+           "type": "string"
+          },
+          "sent_to": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "expires": {
+           "type": [
+            "string",
+            "null"
+           ],
+           "format": "date-time"
+          }
+         }
+        },
+        "example": {
+         "object": "authorization_link",
+         "account": "acct_8c699d5ddade42978993091014f72360",
+         "url": "https://developers.krows.app/es/authorize/#t=…",
+         "sent_to": null,
+         "expires": "2027-01-21T09:30:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "$ref": "#/components/responses/Error"
+     }
+    }
+   }
+  },
   "/webhook_endpoints": {
    "post": {
     "operationId": "webhook_endpoints_create",
@@ -6309,6 +7091,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -6387,7 +7172,11 @@
     "tags": [
      "Webhook endpoints"
     ],
-    "parameters": [],
+    "parameters": [
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
+     }
+    ],
     "responses": {
      "200": {
       "description": "OK",
@@ -6456,6 +7245,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6503,6 +7295,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -6585,6 +7380,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6639,6 +7437,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6705,6 +7506,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6739,6 +7543,7 @@
            "id": "evt_ce0fd9d098df684536b9a73f",
            "object": "event",
            "type": "invoice.paid",
+           "account": "acct_9fa1b368ce574f888a1b4747b7e774df",
            "mode": "test",
            "created": "2026-12-22T09:30:00.000Z",
            "data": {
@@ -6822,6 +7627,9 @@
       "schema": {
        "type": "string"
       }
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -6836,6 +7644,7 @@
          "id": "evt_ce0fd9d098df684536b9a73f",
          "object": "event",
          "type": "invoice.paid",
+         "account": "acct_9fa1b368ce574f888a1b4747b7e774df",
          "mode": "test",
          "created": "2026-12-22T09:30:00.000Z",
          "data": {
@@ -6920,6 +7729,9 @@
      },
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "requestBody": {
@@ -7007,6 +7819,9 @@
     "parameters": [
      {
       "$ref": "#/components/parameters/IdempotencyKey"
+     },
+     {
+      "$ref": "#/components/parameters/KrowsAccount"
      }
     ],
     "responses": {
@@ -8598,6 +9413,14 @@
    }
   },
   "parameters": {
+   "KrowsAccount": {
+    "name": "Krows-Account",
+    "in": "header",
+    "schema": {
+     "type": "string"
+    },
+    "description": "Only with a developer key, and then it is required: the account (acct_…) this request is for."
+   },
    "IdempotencyKey": {
     "name": "Idempotency-Key",
     "in": "header",
@@ -10261,6 +11084,127 @@
      }
     }
    },
+   "connected_account": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Unique ID of the object."
+     },
+     "object": {
+      "type": "string",
+      "description": "Type of object."
+     },
+     "type": {
+      "type": "string",
+      "description": "`company` or `individual`. If you don't send it, it comes from the tax ID.",
+      "enum": [
+       "company",
+       "individual"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "What you call it. It is not on the invoices."
+     },
+     "legal_name": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Its name on the invoices. For a self-employed person, their full name. Defaults to `name`."
+     },
+     "tax_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Spanish tax ID: NIF, NIE or CIF. It is checked."
+     },
+     "address": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Its address on the invoices. Needed before the authorization."
+     },
+     "city": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "City where it signs the authorization."
+     },
+     "country": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Always `ES` for now."
+     },
+     "email": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Whoever represents it."
+     },
+     "can_issue_live": {
+      "type": "boolean",
+      "description": "`true` when it is authorized and can issue real invoices."
+     },
+     "authorization": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "properties": {
+       "status": {
+        "type": "string"
+       },
+       "pending": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "requested": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "authorized": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "description": "`status` is `not_started`, `pending`, `active` or `revoked`. `pending` lists what is missing: `company_document`, `identity` or `signature`."
+     },
+     "external_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Your own ID for this customer. It cannot repeat among your accounts."
+     },
+     "metadata": {
+      "type": "object",
+      "description": "Up to 20 keys of your own, with text, numbers or booleans. Sending it replaces the previous one."
+     },
+     "archived": {
+      "type": "boolean",
+      "description": "`true` if you archived it."
+     },
+     "created": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was created."
+     }
+    }
+   },
    "webhook_endpoint": {
     "type": "object",
     "properties": {
@@ -10323,6 +11267,13 @@
       "type": "string",
       "description": "What happened. See the list of events."
      },
+     "account": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "The company it is from. With a developer key, this is how you know which customer it is."
+     },
      "mode": {
       "type": "string",
       "description": "`test` or `live`, depending on the key you used."
@@ -10362,13 +11313,21 @@
        "code": {
         "type": "string",
         "enum": [
+         "account_already_authorized",
+         "account_archived",
+         "account_exists",
          "account_incomplete",
+         "account_not_allowed",
+         "account_not_authorized",
+         "account_required",
+         "account_verified",
          "action_invalid",
          "amount_invalid",
          "amount_too_large",
          "api_key_expired",
          "api_key_invalid",
          "api_key_missing",
+         "billing_required",
          "busy",
          "conflict",
          "content_type_invalid",
@@ -10377,6 +11336,8 @@
          "customer_email_missing",
          "customer_required",
          "customer_tax_id_required",
+         "developer_key_required",
+         "developer_suspended",
          "email_invalid",
          "email_required",
          "email_taken",
@@ -10413,6 +11374,7 @@
          "month_invalid",
          "name_required",
          "not_an_approver",
+         "not_available_for_accounts",
          "note_required",
          "online_payments_off",
          "parameter_invalid",
@@ -10433,6 +11395,7 @@
          "route_missing",
          "session_not_open",
          "simplified_limit",
+         "spending_cap_reached",
          "startup_missing",
          "subscription_canceled",
          "subscription_not_canceling",

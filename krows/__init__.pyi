@@ -400,6 +400,26 @@ class Account:
         """Get the account."""
 
 
+class Accounts:
+    def create(self, *, idempotency_key: Optional[str] = ..., name: str, tax_id: str, legal_name: str = ..., type: str = ..., address: Optional[str] = ..., city: Optional[str] = ..., email: Optional[str] = ..., external_id: Optional[str] = ..., metadata: Optional[Dict[str, Any]] = ...) -> Object:
+        """Create an account. It works in test mode right away. The same `tax_id` cannot be in two of your accounts."""
+
+    def list(self, *, external_id: str = ..., archived: str = ..., limit: int = ..., starting_after: str = ...) -> Pages:
+        """List accounts."""
+
+    def get(self, id: str) -> Object:
+        """Get an account."""
+
+    def update(self, id: str, *, idempotency_key: Optional[str] = ..., name: str = ..., legal_name: str = ..., tax_id: str = ..., address: Optional[str] = ..., city: Optional[str] = ..., email: Optional[str] = ..., external_id: Optional[str] = ..., metadata: Optional[Dict[str, Any]] = ...) -> Object:
+        """Change an account. Once it is authorized, `tax_id` and `legal_name` come from its documents and no longer change."""
+
+    def delete(self, id: str, *, idempotency_key: Optional[str] = ...) -> Object:
+        """Archive an account. It stops issuing at once and cannot be brought back. Its data can still be read."""
+
+    def authorization_link(self, id: str, *, idempotency_key: Optional[str] = ..., email: str = ..., return_url: str = ..., language: str = ...) -> Object:
+        """Ask for authorization. Returns a link that works for 30 days. Whoever represents the company opens it, identifies themselves and signs. Needs a card in your console."""
+
+
 class WebhookEndpoints:
     def create(self, *, idempotency_key: Optional[str] = ..., url: str, events: List[str] = ..., active: bool = ...) -> Object:
         """Create an endpoint. This is the only time you will see the `secret`. Without `events`, it receives everything."""
@@ -495,6 +515,7 @@ class Krows:
     suppliers: Suppliers
     expenses: Expenses
     account: Account
+    accounts: Accounts
     webhook_endpoints: WebhookEndpoints
     events: Events
     test_helpers: TestHelpers
@@ -505,8 +526,11 @@ class Krows:
     rewards: Rewards
     checkout: Checkout
 
-    def __init__(self, key: Optional[str] = ..., *, base_url: Optional[str] = ..., timeout: float = ..., max_retries: int = ...) -> None:
-        """Without a key it uses the KROWS_KEY environment variable."""
+    def __init__(self, key: Optional[str] = ..., *, base_url: Optional[str] = ..., timeout: float = ..., max_retries: int = ..., account: Optional[str] = ...) -> None:
+        """Without a key it uses the KROWS_KEY environment variable. With a developer key, account is the company every request is for."""
+
+    def with_account(self, account: str) -> "Krows":
+        """The same key acting for one of your accounts. Only for developer keys: https://developers.krows.app/platform/"""
 
     def request(self, method: str, path: str, params: Optional[Dict[str, Any]] = ..., *, idempotency_key: Optional[str] = ...) -> Object:
         """Any route, including ones newer than this version of the library."""

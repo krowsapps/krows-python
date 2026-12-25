@@ -24,7 +24,7 @@ import uuid
 
 from ._routes import API_VERSION, ROUTES
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 __all__ = ["Krows", "KrowsError", "Object", "Pages", "webhooks"]
 _RETRY = {408, 425, 429, 502, 503, 504}
 
@@ -115,12 +115,12 @@ class _Resource:
 
 
 class Krows:
-    def __init__(self, key=None, *, base_url=None, timeout=30, max_retries=2):
+    def __init__(self, key=None, *, base_url=None, timeout=30, max_retries=2, account=None):
         key = key or os.environ.get("KROWS_KEY") or ""
         if not re.match(r"(sk|rk)_(test|live)_", key):
-            raise KrowsError("Krows needs a secret key, which starts with sk_test_, sk_live_, rk_test_ or rk_live_. Create one at https://app.krows.app/?devs=api", "authentication_error", "key_missing")
+            raise KrowsError("Krows needs a secret key, which starts with sk_test_, sk_live_, rk_test_ or rk_live_. Create one at https://app.krows.app/?devs=api, or at https://developers.krows.app/console/ if it is for your customers", "authentication_error", "key_missing")
         self._key, self._base = key, (base_url or os.environ.get("KROWS_API") or "https://api.krows.app/v1").rstrip("/")
-        self._timeout, self._retries, self.webhooks = timeout, max_retries, webhooks
+        self._timeout, self._retries, self._account, self.webhooks = timeout, max_retries, account or os.environ.get("KROWS_ACCOUNT"), webhooks
         for route in ROUTES:
             at = self
             for i, part in enumerate(route[0].split(".")):
@@ -148,12 +148,18 @@ class Krows:
         call.__name__, call.__qualname__, call.__doc__ = fn, f"{resource}.{fn}", f"{method} /v1{path}"
         return call
 
+    def with_account(self, account):
+        """The same key acting for one of your accounts. Only for developer keys."""
+        return Krows(self._key, base_url=self._base, timeout=self._timeout, max_retries=self._retries, account=account)
+
     def request(self, method, path, params=None, *, idempotency_key=None):
         """Any route, including ones newer than this version of the library."""
         return self._send(method.upper(), re.sub(r"^(/v1)?/?", "/", path, count=1), params or {}, idempotency_key)
 
     def _send(self, method, path, params, idempotency_key=None, binary=False):
         headers = {"Authorization": f"Bearer {self._key}", "Accept": "*/*" if binary else "application/json", "User-Agent": f"krows-python/{__version__}", "Krows-Client": f"krows-python/{__version__} api/{API_VERSION}"}
+        if self._account:
+            headers["Krows-Account"] = self._account
         url, body = self._base + path, None
         if method == "GET":
             q = {k: _text(v) for k, v in params.items() if v is not None}

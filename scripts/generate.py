@@ -103,8 +103,11 @@ with open(os.path.join(HERE, "krows", "__init__.pyi"), "w", encoding="utf-8") as
     for a in dict.fromkeys(r.split(".")[0] for r in (x[0] for x in routes)):
         f.write(f"    {a}: {title(a)}\n")
     f.write('''
-    def __init__(self, key: Optional[str] = ..., *, base_url: Optional[str] = ..., timeout: float = ..., max_retries: int = ...) -> None:
-        """Without a key it uses the KROWS_KEY environment variable."""
+    def __init__(self, key: Optional[str] = ..., *, base_url: Optional[str] = ..., timeout: float = ..., max_retries: int = ..., account: Optional[str] = ...) -> None:
+        """Without a key it uses the KROWS_KEY environment variable. With a developer key, account is the company every request is for."""
+
+    def with_account(self, account: str) -> "Krows":
+        """The same key acting for one of your accounts. Only for developer keys: https://developers.krows.app/platform/"""
 
     def request(self, method: str, path: str, params: Optional[Dict[str, Any]] = ..., *, idempotency_key: Optional[str] = ...) -> Object:
         """Any route, including ones newer than this version of the library."""
